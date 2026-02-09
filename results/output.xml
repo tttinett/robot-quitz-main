@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.3 on win32)" generated="2026-02-09T20:10:11.839995" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot-Quitz-Main" source="D:\test\robot-quitz-main\robot-quitz-main">
+<suite id="s1-s1" name="Login" source="D:\test\robot-quitz-main\robot-quitz-main\login.robot">
+<test id="s1-s1-t1" name="F01.2_Login_Test" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-09T20:10:11.998221" level="INFO">Opening browser 'chrome' to base url 'https://chiangmuan.igovapp.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-09T20:10:11.997846" elapsed="1.973437"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-09T20:10:13.971808" elapsed="0.033831"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>15s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-02-09T20:10:14.006077" elapsed="0.001300"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[contains(text(),'เข้าสู่ระบบ')]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-09T20:10:14.007702" elapsed="0.019167"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-09T20:10:14.028088" level="INFO">Clicking element 'xpath=//*[contains(text(),'เข้าสู่ระบบ')]'.</msg>
+<arg>xpath=//*[contains(text(),'เข้าสู่ระบบ')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-09T20:10:14.027549" elapsed="1.802329"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[contains(@href,'line')]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-09T20:10:15.830373" elapsed="0.223915"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-09T20:10:16.055011" level="INFO">Clicking element 'xpath=//a[contains(@href,'line')]'.</msg>
+<arg>xpath=//a[contains(@href,'line')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-09T20:10:16.054642" elapsed="0.091919"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>line</arg>
+<arg>20s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-02-09T20:10:16.146949" elapsed="0.005318"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${WELCOME_TEXT}</arg>
+<arg>120s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-09T20:10:16.152746" elapsed="15.938554"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-09T20:10:32.098921" level="INFO">Current page contains text 'ยินดีต้อนรับ'.</msg>
+<arg>${WELCOME_TEXT}</arg>
+<arg>message=Login Success</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-09T20:10:32.091881" elapsed="0.007451"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>===== LOGIN SUCCESS =====</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-09T20:10:32.099828" elapsed="0.000616"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-09T20:10:32.100869" elapsed="2.097964"/>
+</kw>
+<doc>ทดสอบการล็อกอินจนถึงหน้ายินดีต้อนรับ และแสดงว่าสำเร็จ</doc>
+<status status="PASS" start="2026-02-09T20:10:11.994424" elapsed="22.204876"/>
+</test>
+<status status="PASS" start="2026-02-09T20:10:11.881481" elapsed="22.321728"/>
+</suite>
+<status status="PASS" start="2026-02-09T20:10:11.843618" elapsed="22.361850"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Robot-Quitz-Main" id="s1" pass="1" fail="0" skip="0">Robot-Quitz-Main</stat>
+<stat name="Login" id="s1-s1" pass="1" fail="0" skip="0">Robot-Quitz-Main.Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
